@@ -13,6 +13,8 @@
 
 Read TCGA and other NCI cancer data as pandas DataFrames in one import. From the [Genomic Data Commons](https://gdc.cancer.gov/) (GDC): per-project clinical, RNA-Seq expression, somatic mutation, copy number, miRNA, RPPA and methylation tables. From the [Imaging Data Commons](https://imaging.datacommons.cancer.gov/) (IDC): per-collection DICOM series indexes with sample DICOM (radiology series and low-resolution slide levels). Everything is read from public S3 or a mounted copy. No account, no download step, no BigQuery.
 
+## Quickstart
+
 ```python
 import scigantic_nci as nci
 
